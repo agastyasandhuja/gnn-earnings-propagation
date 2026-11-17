@@ -1,0 +1,56 @@
+{
+  "staples": {
+    "universe": 18,
+    "claims_all_types": 27,
+    "distinct_typed_pairs": 27,
+    "active_2025_directed_pairs": 20,
+    "no_event_tickers": [],
+    "no_price_tickers": [],
+    "caution": "Sparse graph, unverified filing-date candidates."
+  },
+  "waste": {
+    "universe": 18,
+    "claims_all_types": 30,
+    "distinct_typed_pairs": 27,
+    "active_2025_directed_pairs": 7,
+    "no_event_tickers": [
+      "BP",
+      "ECOL",
+      "GFL",
+      "MEG",
+      "NVRI",
+      "SHEL",
+      "SRCL",
+      "TTE"
+    ],
+    "no_price_tickers": [
+      "ECOL",
+      "MEG",
+      "SRCL"
+    ],
+    "caution": "Sparse graph, unverified filing-date candidates."
+  },
+  "utilities": {
+    "universe": 17,
+    "claims_all_types": 19,
+    "distinct_typed_pairs": 18,
+    "active_2025_directed_pairs": 3,
+    "no_event_tickers": [],
+    "no_price_tickers": [],
+    "caution": "Sparse graph, unverified filing-date candidates."
+  },
+  "healthcare": {
+    "universe": 20,
+    "claims_all_types": 45,
+    "distinct_typed_pairs": 44,
+    "active_2025_directed_pairs": 29,
+    "no_event_tickers": [
+      "AZN",
+      "GSK",
+      "NVS",
+      "SNY"
+    ],
+    "no_price_tickers": [],
+    "caution": "Sparse graph, unverified filing-date candidates."
+  }
+}
