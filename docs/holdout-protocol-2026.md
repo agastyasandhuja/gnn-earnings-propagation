@@ -1,0 +1,9 @@
+# Independent holdout protocol review
+
+The controlling model and evaluation freeze is [protocol-supplier-forecast.md](protocol-supplier-forecast.md), recorded before this extension inspected 2026 supplier outcomes. This note records the independent review and supersedes the earlier draft here.
+
+Primary forecasts share a fixed Walmart decision cutoff and the latest verifiable analyst consensus strictly before that release. Supplier fiscal periods and accounting/share basis must match across all models. Earlier predecision snapshots supply analyst revision features. The freshest pre-target consensus is a separate later-horizon sensitivity. Its errors cannot be compared directly as an identical-information contest.
+
+The 2026 holdout is supplier reports from January 1 through November 17, with each report linked to its latest eligible preceding Walmart decision within 120 days. A late-2025 Walmart source decision may therefore generate a 2026 target. The November 19, 2026 Walmart release is future information at the retrieval cutoff and is excluded. Repeated matches to the same supplier quarter are resolved before evaluating outcomes. All model specifications and missing-data rules are fixed in the controlling protocol. Training labels must have been public before each forecast decision. Any labels public during 2026 are excluded from the fixed 2021–2025 training fit.
+
+The first later supplier report must be selected before checking forecast or actual coverage, so missingness cannot silently substitute a subsequent quarter. Fiscal month matching bridges vendor calendar labels and issuer 52/53-week period ends only where unambiguous. Track exclusions, actual accounting basis, source links, snapshot date and archive timestamp. No 2026 supplier EPS values were inspected for this independent extension before the controlling model freeze. Existing downloaded files may already contain those rows, so researcher blinding is not established.

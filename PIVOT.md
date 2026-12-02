@@ -1,16 +1,17 @@
-# Walmart consensus surprise
+# Supplier EPS with operating information
 
-Replace price reaction with an EPS surprise against frozen analyst consensus. Walmart added little over supplier bias alone.
+Use supplier history and revisions before testing incremental Walmart operating information in the locked evaluation.
 
-[Research report](docs/walmart-consensus-results.md).
+[Research report](docs/supplier-forecast-results.md).
 
 ## Code to read
 
-- [run_consensus_dolt.py](src/run_consensus_dolt.py)
-- [consensus_fundamentals.py](src/consensus_fundamentals.py)
+- [supplier_forecast_model.py](src/supplier_forecast_model.py)
+- [run_supplier_holdout.py](src/run_supplier_holdout.py)
 
 ## Tests introduced here
 
-- [test_consensus_fundamentals.py](tests/test_consensus_fundamentals.py)
+- [test_supplier_forecast_model.py](tests/test_supplier_forecast_model.py)
+- [test_supplier_holdout.py](tests/test_supplier_holdout.py)
 
 [All research pivots](https://github.com/agastyasandhuja/gnn-earnings-propagation/blob/research/overview/docs/pivots.md).
