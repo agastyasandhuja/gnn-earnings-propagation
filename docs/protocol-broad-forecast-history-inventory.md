@@ -1,0 +1,11 @@
+# Fixed-universe historical forecast input inventory
+
+Continue the original 100-company universe without replacements. This is source coverage and candidate discovery, not a scored model experiment. Freeze this plan before retrieving the additional historical calendar rows. Existing earnings outcomes and stock returns are already inspected; no resulting panel is a pristine holdout.
+
+Read the public earnings calendar from the fixed November 16, 2026 consensus archive commit `ghfp1qlt8lv4rr4m1u3c9ibhjgc8v7ik`, for dates January 1, 2021 through November 19, 2026. Use bounded symbol chunks and pagination; include only already documented issuer ticker aliases and preserve their provenance. Calendar dates and Before/After-market labels are discovery aids, not verified first disclosure clocks or quarterly accounting bridges.
+
+Combine the original baseline quarterly history and first-complete quarterly observations by issuer/period. Do not overwrite baseline quarters with later revisions. Provisionally associate each quarter with the earliest calendar date strictly after its vendor period end and within 150 calendar days, preserving the candidates and all ambiguities. An overlap in which two quarters map to one release is unresolved, never certified. This rule is solely for locating source documents; an issuer release must explicitly establish the fiscal quarter before the record can be used in a model.
+
+Inventory SEC submissions metadata already on disk. For each provisional date, retain 8-K Item 2.02 filings whose report date equals the calendar date and filing date lies from that date through seven days later. Preserve missing files, absent filings, multiple matches and stale cache limitations. A filing match establishes a source to inspect, not verification of adjusted EPS, the first public release date, or consensus comparability. Foreign issuers/6-K and unsupported filing cases remain visible.
+
+Report source coverage, collision and missingness counts only. Do not compute forecast errors, choose favorable companies, train a new model, tune a trading threshold, or infer profitability. Required next stages are primary-document fiscal-quarter/date/basis verification, corresponding fresh consensus histories committed before releases, and at least four comparable completed historical errors before any correction prediction.

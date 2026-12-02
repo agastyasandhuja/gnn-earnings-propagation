@@ -1,18 +1,16 @@
-# Broad-universe earnings trading
+# Point-in-time estimate and release provenance
 
-Expand to the fixed 100-company universe and retain corporate-action unknowns. The conditional strategy failed to beat cash.
+Recover original releases and vintage evidence. The source checks leave unresolved definition and timing requirements for new training labels.
 
-[Research report](docs/broad-earnings-results.md).
+[Research report](docs/broad-training-source-results.md).
 
 ## Code to read
 
-- [broad_earnings_engine.py](src/broad_earnings_engine.py)
-- [broad_earnings_engine_actions.py](src/broad_earnings_engine_actions.py)
+- [broad_forecast_provenance.py](src/broad_forecast_provenance.py)
+- [broad_forecast_history_inventory.py](src/broad_forecast_history_inventory.py)
 
 ## Tests introduced here
 
-- [test_acquire_broad_earnings.py](tests/test_acquire_broad_earnings.py)
-- [test_broad_corporate_actions.py](tests/test_broad_corporate_actions.py)
-- [test_broad_earnings.py](tests/test_broad_earnings.py)
+- [test_broad_forecast_provenance.py](tests/test_broad_forecast_provenance.py)
 
 [All research pivots](https://github.com/agastyasandhuja/gnn-earnings-propagation/blob/research/overview/docs/pivots.md).
