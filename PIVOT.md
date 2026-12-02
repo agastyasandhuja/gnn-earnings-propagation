@@ -1,16 +1,15 @@
-# Point-in-time estimate and release provenance
+# Broader company EPS calibration
 
-Recover original releases and vintage evidence. The source checks leave unresolved definition and timing requirements for new training labels.
+Test whether company-specific adjustments generalize. The 591-report company correction failed.
 
-[Research report](docs/broad-training-source-results.md).
+[Research report](docs/broad-archive-calibration-results.md).
 
 ## Code to read
 
-- [broad_forecast_provenance.py](src/broad_forecast_provenance.py)
-- [broad_forecast_history_inventory.py](src/broad_forecast_history_inventory.py)
+- [broad_archive_calibration.py](src/broad_archive_calibration.py)
 
 ## Tests introduced here
 
-- [test_broad_forecast_provenance.py](tests/test_broad_forecast_provenance.py)
+- [test_broad_archive_calibration.py](tests/test_broad_archive_calibration.py)
 
 [All research pivots](https://github.com/agastyasandhuja/gnn-earnings-propagation/blob/research/overview/docs/pivots.md).
