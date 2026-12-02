@@ -1,11 +1,15 @@
-# Four-ecosystem expansion
+# Walmart supplier event study
 
-Compare the semiconductor hypothesis across four lower-volatility ecosystems. Graph links worsened the forecast in all four exploratory screens.
+Narrow to verified Walmart release times and disclosed supplier exposure.
 
-[Research report](docs/ecosystem-results.md).
+[Research report](docs/walmart-results.md).
 
 ## Code to read
 
-- [compare_ecosystems.py](src/../compare_ecosystems.py)
+- [walmart_suppliers.py](src/walmart_suppliers.py)
+
+## Tests introduced here
+
+- [test_walmart_suppliers.py](tests/test_walmart_suppliers.py)
 
 [All research pivots](https://github.com/agastyasandhuja/gnn-earnings-propagation/blob/research/overview/docs/pivots.md).
