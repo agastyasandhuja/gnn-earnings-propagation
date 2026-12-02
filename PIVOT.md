@@ -1,13 +1,11 @@
-# Semiconductor earnings spillovers
+# Four-ecosystem expansion
 
-Inspect the initial directed-ridge and one-hop GNN designs and the public disclosure graph. The previously reported estimates remain unreproduced.
+Compare the semiconductor hypothesis across four lower-volatility ecosystems. Graph links worsened the forecast in all four exploratory screens.
 
-[Research report](docs/research-report.md).
+[Research report](docs/ecosystem-results.md).
 
 ## Code to read
 
-- [analysis.py](src/analysis.py)
-- [gnn.py](src/gnn.py)
-- [event_study.py](src/event_study.py)
+- [compare_ecosystems.py](src/../compare_ecosystems.py)
 
 [All research pivots](https://github.com/agastyasandhuja/gnn-earnings-propagation/blob/research/overview/docs/pivots.md).
