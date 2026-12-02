@@ -1,16 +1,18 @@
-# Full historical Revere graph
+# Customer price momentum
 
-Expand the graph to 1.59 million distinct historical supplier–customer pairs and audit its construction.
+Form industry-adjusted customer signals on the full graph. Corporate actions block a complete recent account, and the hypothetical merger sensitivity trails the market.
 
-[Research report](docs/wrds-full-company-graph-results.md).
+[Research report](docs/wrds-customer-momentum-status.md).
 
 ## Code to read
 
-- [build_wrds_company_graph.py](src/build_wrds_company_graph.py)
-- [audit_wrds_company_graph.py](src/audit_wrds_company_graph.py)
+- [wrds_customer_momentum_prepare_v2.py](src/wrds_customer_momentum_prepare_v2.py)
+- [wrds_customer_momentum_accounts_recovered.py](src/wrds_customer_momentum_accounts_recovered.py)
 
 ## Tests introduced here
 
-- [test_wrds_company_graph.py](tests/test_wrds_company_graph.py)
+- [test_wrds_customer_accounts.py](tests/test_wrds_customer_accounts.py)
+- [test_wrds_customer_ciz_flags.py](tests/test_wrds_customer_ciz_flags.py)
+- [test_wrds_customer_endpoint_recovery.py](tests/test_wrds_customer_endpoint_recovery.py)
 
 [All research pivots](https://github.com/agastyasandhuja/gnn-earnings-propagation/blob/research/overview/docs/pivots.md).

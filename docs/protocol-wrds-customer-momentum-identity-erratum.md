@@ -1,0 +1,12 @@
+# Pre-payoff identity/calendar correction
+
+Recorded after first formation preparation and **before any portfolio return, test statistic or strategy payoff was calculated**. The original protocol, implementation, database, 247-month targets and formation freeze remain unchanged under `output/wrds_customer_momentum/`. The first preparation is incomplete: November 2014, 2016, 2021, 2022 and 2023 have no usable supplier cohort. This correction is based on source-date/identifier evidence, not observed strategy returns.
+
+Two data-convention issues require correction:
+
+1. CRSP MthCalDt is the last monthly trading session in this export, rather than always the last calendar date. Convert it to calendar month end for the protocol's G/S/H calendar labels and historical graph/company lookups. Preserve the actual SPY MthPrcDt as the execution session. For example, November 2014 is dated November 28 in the export; the protocol's calendar label is November 30.
+2. Revere refreshes many company records annually without changing the CUSIP. The original strict-interior match incorrectly treats touching records with an unchanged identifier as an identity break. Apple's company ID 777 has CUSIP 037833100 both in the record ending August 31, 2021 and in the next record starting August 31, 2021. Coalesce overlapping or exactly touching intervals **only within the same company ID and normalized CUSIP8** before applying start < G < end. A real date gap or change of CUSIP remains a break. Never bridge different company IDs, different CUSIPs, missing identifiers or a gap using a future ticker/name match. Preserve every original history row separately.
+
+All other rules in [the original protocol](protocol-wrds-customer-momentum.md) remain fixed, including three-month graph lag relative to H, two-month signal lag, stock/industry eligibility, cost, four benchmarks, periods, coverage gates and uncertainty comparisons. The supply graph's record intervals and strict-interior rule are unchanged. No selection threshold, sector, horizon or portfolio accounting is optimized.
+
+Implement and freeze corrected formation in a separate `output/wrds_customer_momentum_identity_v2/` directory before scoring. Independently verify that coalescing never spans an actual identity gap and that the dated source joins obey G < S < execution < H. Any subsequent numerical success remains conditional development evidence with the original source-timing and execution limitations.
