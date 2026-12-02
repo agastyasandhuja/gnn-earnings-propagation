@@ -1,0 +1,11 @@
+# Common analyst-error calibration: explicitly post-hoc diagnostic
+
+The common median was a baseline, not the primary candidate, in the failed broad company-correction test. Its already observed descriptive advantage motivates this diagnostic. This does not rescue that failed primary test or constitute a new holdout. Keep all old predictions, histories, metrics and freezes unchanged.
+
+Use exactly the parent's 591-report primary panel and its already fixed same-event/filing-date sensitivity. Compare the parent's unchanged pooled-median forecast against unchanged consensus, with issuer-equal normalized absolute EPS error as the primary diagnostic. No new fits, correction sizes, denominators, company selection, dates or outcome clipping. Report all companies and quarters. Use 5000 whole-filing-calendar-quarter resamples with seed17; report a two-sided95% interval and the sorted zero-based index125 lower bound. This is descriptive post-hoc uncertainty, not a prespecified success gate or project-wide adjusted evidence.
+
+Independently audit the calculation with issuer-by-quarter sum/count matrices and the same sampled quarter IDs, rather than importing the original score function. Preserve the provider target, first-observed label availability and all historical basis/first-release qualifications.
+
+Before claiming any forecast edge, inventory the difference between the selected Item2.02 filing proxy and the first archive observation of its stored EPS actual for every primary report. Convert the observation timestamp to New York date. A large gap is a review flag, not proof the filing is wrong or proof the actual was unavailable publicly. No lag-based performance subgroups or exclusions. Queue twelve largest positive gaps, ties ticker/quarter, for document review; include all cases in coverage. Also retain the FDMT2024Dec case already encountered while reading the existing first prediction. Review source chronology and quarter, never infer an accounting match from a number alone.
+
+No new trading test or prospective forecast follows automatically from favorable descriptive uncertainty. Next validation would require independently reconciled release/basis data and an unconsumed company panel or future outcomes. A post-hoc gain cannot fulfill the active profitable-edge objective.
