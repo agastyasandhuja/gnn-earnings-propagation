@@ -1,17 +1,18 @@
-# Costed WRDS options
+# Public and extended options pilots
 
-Translate forecast gains into bid/ask and fee-aware trades. Completed primary trades lost money and open quote gaps remained.
+Test bounded public options and extended SPY recorded bids. Thin fills and missing marks limit the apparent gains.
 
-[Research report](docs/wrds-staples-options-results.md).
+[Research report](docs/extended-options-results.md).
 
 ## Code to read
 
-- [wrds_options_account.py](src/wrds_options_account.py)
-- [wrds_zero_bid_diagnostic.py](src/wrds_zero_bid_diagnostic.py)
+- [volatility_options_pilot.py](src/volatility_options_pilot.py)
+- [options_recorded_bid_engine.py](src/options_recorded_bid_engine.py)
+- [extended_options_screen.py](src/extended_options_screen.py)
 
 ## Tests introduced here
 
-- [test_wrds_options_account.py](tests/test_wrds_options_account.py)
-- [test_wrds_zero_bid_diagnostic.py](tests/test_wrds_zero_bid_diagnostic.py)
+- [test_options_source_probe.py](tests/test_options_source_probe.py)
+- [test_volatility_options_pilot.py](tests/test_volatility_options_pilot.py)
 
 [All research pivots](https://github.com/agastyasandhuja/gnn-earnings-propagation/blob/research/overview/docs/pivots.md).

@@ -1,0 +1,9 @@
+# Pilot contract terms review
+
+Reviewed before the first option performance evaluation on November 19, 2026. This supports a conditional standard-contract calculation, not a contract-level OCC deliverable certificate or live trading authorization.
+
+[OCC equity option specifications](https://www.theocc.com/clearance-and-settlement/clearing/equity-options-product-specifications) establish the standard 100-share unit and $100 premium-point multiplier, American exercise, and the possibility of adjusted deliverables following corporate actions. [Cboe's SPY comparison](https://www.cboe.com/tradable-products/product-comparison) independently gives the $100 multiplier and physical American settlement for SPY options.
+
+The preparation permits only literal KO/SPY roots and verifies that each OSI contract's expiry, option type and strike match its source fields. Numeric adjusted roots and other markets are excluded. [Coca-Cola's issuer split history](https://investors.coca-colacompany.com/stock-info/splits) lists its latest split in July 2012. Its [2022 regular-dividend declaration](https://investors.coca-colacompany.com/news-events/press-releases/detail/1054/coca-cola-board-of-directors-declares-regular-quarterly-dividend) documents a $0.44 quarterly cash dividend. The cached SPY history contains distributions and no split events. These support the ordinary-standard interpretation but do not provide an exhaustive contract-specific special-action/deliverable archive.
+
+The sample README explicitly says it does not supply adjusted-contract multipliers/deliverables. Therefore the implementation gate remains conditional. No selected trade is held to expiry, no early exercise is assumed, and no short option/stock or assignment is modeled. A positive modeled result must not be described as verified executable profit. Future implementation requires exact contract terms and synchronized tradable quotes.
