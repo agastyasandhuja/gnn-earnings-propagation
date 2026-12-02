@@ -1,16 +1,18 @@
-# Anticipation and post-earnings drift
+# Broad-universe earnings trading
 
-Translate forecast error into a costed price strategy. The fixed pre-earnings and drift tests failed their success criteria.
+Expand to the fixed 100-company universe and retain corporate-action unknowns. The conditional strategy failed to beat cash.
 
-[Research report](docs/earnings-trading-results.md).
+[Research report](docs/broad-earnings-results.md).
 
 ## Code to read
 
-- [earnings_backtest_core.py](src/earnings_backtest_core.py)
-- [evaluate_earnings_backtest.py](src/evaluate_earnings_backtest.py)
+- [broad_earnings_engine.py](src/broad_earnings_engine.py)
+- [broad_earnings_engine_actions.py](src/broad_earnings_engine_actions.py)
 
 ## Tests introduced here
 
-- [test_earnings_backtest_core.py](tests/test_earnings_backtest_core.py)
+- [test_acquire_broad_earnings.py](tests/test_acquire_broad_earnings.py)
+- [test_broad_corporate_actions.py](tests/test_broad_corporate_actions.py)
+- [test_broad_earnings.py](tests/test_broad_earnings.py)
 
 [All research pivots](https://github.com/agastyasandhuja/gnn-earnings-propagation/blob/research/overview/docs/pivots.md).
