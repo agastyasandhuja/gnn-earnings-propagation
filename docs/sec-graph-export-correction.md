@@ -1,0 +1,9 @@
+# Target export compatibility correction before payoff
+
+The first actual screened graph-formation run (session81713) exited1 after constructing the target tables, at DuckDB2.0.0's `table().order().write_parquet()` call. The preceding scalar COUNT result had been read with `fetchone()` but not fully drained. The installed library rejects its relation API while that result remains active. A minimal synthetic reproduction exhibits the same failure and succeeds after `fetchall()` drains the remaining result.
+
+Separate `prepare_sec_earnings_graph_v2.py` adds only an export helper that drains that final result before invoking the unchanged sorted Parquet export. **All selection SQL, earnings inputs, industries, cohort/rank/weight rules, counts, coverage gates and downstream accounting/statistics remain unchanged.** The helper's regression test uses the real pending-count-query interaction and verifies exact sorted exported targets and unchanged source rows.
+
+The failed original graph directory, frozen original stage/wrapper and its preassembly context are preserved. The corrected run uses `run_sec_income_screened_graph_v3.py` and a separate `output/sec_earnings_graph_income_screen_v2/` directory. The existing completed screened stock features and independent raw-control/mask audit are reused unchanged. The corrected wrapper uses the original frozen independent graph auditor, account evaluator and independent cash auditor with this new output path.
+
+`screen_graph_export_correction_pre_payoff_freeze.json` binds the compatibility helper, wrapper, regression, prior freezes, failed output hashes and already completed screened-feature audit before the retry. No graph payoff or new accuracy result has been calculated. Actual historical graph reconstruction and account audits remain necessary; the small compatibility test is not proof of either.
