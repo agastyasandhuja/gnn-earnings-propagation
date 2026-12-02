@@ -1,0 +1,9 @@
+# Preserve the first extraction and support observed table layouts
+
+The first fixed extraction recovered 24 of 34 quarterly figures. Its ten failures are preserved in `output/supplier_quarterly_revenue_release_bridge_v1/`. No model fit or forecast loss was computed.
+
+Six PG statements place their USD-million unit caption immediately before the consolidated heading; version 2 includes the preceding 200 characters when checking units. Three Conagra statements contain zero-width format characters between table cells; version 2 removes only U+200B and U+FEFF before whitespace normalization. One General Mills statement uses “Consolidated Statements of (Loss) Earnings”; version 2 recognizes that optional heading modifier. These corrections do not change the quarterly marker, annual/YTD rejection, current-column selection, amount scaling or fiscal-identity rules.
+
+The two missing Campbell releases were handled separately. The FY2021 original HTML was acquired. Direct FY2025 issuer HTML, SEC directory and PDF downloads returned 403 responses; those failures are retained without identity changes or repeated requests. The public web retrieval supplied the original issuer HTML and PDF text. The native HTML tables independently identify quarterly reported net sales of USD2,321 million for August 3, 2025, distinct from annual USD10,253 million. The PDF text agrees. Browser preview and screenshot output did not expose a usable rendered page, so no visual-verification claim is made. The single manual source fact records this limitation and links the original issuer HTML; it is not an analyst-accounting approval.
+
+Freeze the new parser and these source-format corrections before repeating extraction. Preserve the original script, freeze, source failures and results. All 34 intended quarters remain; no failed company, fiscal period or unfavorable observation is removed.
