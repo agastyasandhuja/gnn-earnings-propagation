@@ -1,0 +1,9 @@
+# Zero-cost diagnostic of the failed filing-reaction strategy
+
+This diagnostic is chosen after observing the failed costed reconstruction. It is explanatory, retrospective research, not a newly validated strategy or fresh holdout. Classify the preceding goal turn as progress: it completed and independently replayed the first 84-month reconstruction and produced a negative economic result.
+
+Run the identical frozen targets, prices, legal conversion conventions, five-session holds, sleeves, cash returns, five-session cash-release assumption and Dell distribution convention with the actual-order cost set to exactly zero. Change only the in-process transaction-cost constant for this isolated sequential diagnostic and restore it on exit; do not edit any frozen production file or costed output. Run customer, equal and own-price books for all three original phases; retain every incomplete account and unpriced right. No sign, universe, horizon, threshold, fee level or sector search is permitted.
+
+Compare customer with the matched equal-weight and own-price books at the same zero cost. Calculate all 84 paired primary monthly differences using the same fixed block-bootstrap draws; do not search subperiods. The zero-cost gap to the 25bp reconstruction is a counterfactual wealth difference including reinvestment and funding effects, not merely the sum of paid fees. Cash is unchanged. The earlier market result remains costed and must not be described as a zero-cost market comparison.
+
+Independently replay cash, stock conversions, receivables and zero-cost trades with Decimal arithmetic. Preserve the original strict and costed reconstructions. A favorable zero-cost figure is not a profitable trading edge: real implementation has costs. A remaining deficit versus matched controls weakens the information-selection hypothesis even before those costs. These tests cannot establish analyst-consensus forecasting superiority.

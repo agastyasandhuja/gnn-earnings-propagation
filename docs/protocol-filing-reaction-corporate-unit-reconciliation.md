@@ -1,0 +1,9 @@
+# Contractual unit values versus vendor terminal conventions
+
+Keep all101 cases, all original trades and the first stopped accounts. This stage compares source conventions; it does not calculate strategy returns or approve cash availability. Freeze the complete reviewed terms, received-stock candidates and independently replayed quote inputs before the comparison.
+
+For every merger, show the published cash amount per old common share and every candidate's published share ratio times its actual closing quote, separately on the legal completion day and the original source-gap day. Add cash and stock reference components only when each is present and finite. Preserve approximate-published allocation notes. Preserve an unpriced contingent right and any separately described distribution as an incomplete consideration state; do not equate its unknown value with zero.
+
+For original gap rows explicitly marked terminal by the vendor, also show previous price times one plus the vendor return, when finite. A nonterminal bid/ask or missing-quote row is not a terminal return. Display residuals against each date-specific candidate reference; do not choose whichever price/date best matches the vendor. Differences can reflect timing, elections, distributions or different data conventions and are not automatically errors in either source.
+
+These are proportional per-old-share reference values, not broker receipts, actual fractional-share proceeds, trade profits, new investment signals or an assessable account. A historical-name candidate, including the quarantined Broadcom issuer change, remains identified as a candidate. No security is selected by its return or excluded on the basis of a discrepancy. All source rows and failed/incomplete cases remain intact. A favorable hypothetical payout cannot authorize a later accounting rule or satisfy the trading-edge goal.

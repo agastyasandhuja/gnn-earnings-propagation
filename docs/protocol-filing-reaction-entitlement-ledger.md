@@ -1,0 +1,13 @@
+# Merger entitlement ledger before any resumed score
+
+The first stopped accounts remain unchanged. Their source review now supplies dated common-share terms for 94 merger cases. This implementation converts those terms into **claims**, not received cash or executable shares. All 101 original cases must remain represented, including the seven nonmerger quote cases and the two unresolved Pepsi proration outcomes.
+
+Use the latest reviewed index and separately sourced contingent-right quantities. A holder is modeled as an ordinary public common shareholder who neither tenders, makes a voluntary election nor demands appraisal. Where the reviewed source explicitly states the non-election allocation, that allocation controls. Otherwise an election-dependent outcome remains unresolved. Never substitute deal-wide averages, stock-election proceeds or employee-award treatment. This holder convention does not establish a particular broker's election behavior.
+
+Separate USD cash receivables, successor-share entitlements and contingent rights. Keep per-share quantities as decimal strings and multiply with bounded exact decimal arithmetic. These proportional entitlements do not establish actual whole-share rounding or cash-in-lieu proceeds. Preserve source precision notes, including the approximately reported Broadcom2016 allocation. An unlisted contingent right retains its quantity and an unknown valuation; do not assign it a zero price or cash value.
+
+Every generated claim starts with payment/delivery availability unverified and immediately spendable false. No ledger entry is approved as an account override. The ledger performs no interest accrual, quote interpolation, return compounding, trade, fee, holding extension or NAV calculation. Legal dates are not automatically broker receipt times. Existing targets, entry/exit dates, costs and first result files must retain their hashes.
+
+Validate positive issuer/case identifiers, unique cases and securities, ISO completion dates, recognized consideration types and finite nonnegative decimal quantities. Reject malformed or contradictory terms. Preserve recognized unresolved states instead of failing over to assumed proceeds. JSON remains data; no executable deserialization, shell invocation or remote fetch is used by the ledger builder.
+
+Before an account consumes these claims, source-specific intraday ordering, successor identity, delivery/payment availability, fractional treatment, missing execution quotes and contingent-right valuation still require explicit treatment and an independently checked implementation. Building the ledger is source/accounting preparation and cannot by itself establish profitability or complete the original test.
