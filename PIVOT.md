@@ -1,11 +1,11 @@
-# Published inventory-change factor
+# Cash-secured index put-writing
 
-Test the fixed academic inventory portfolio. Gross and modeled net results trailed bills.
+Use the Cboe PUT series as a bounded screen. It trailed the beta-matched stock/cash benchmark.
 
-[Research report](docs/inventory-change-replication-results.md).
+[Research report](docs/putwrite-feasibility-results.md).
 
 ## Code to read
 
-- [inventory_change_replication.py](src/inventory_change_replication.py)
+- [putwrite_feasibility.py](src/putwrite_feasibility.py)
 
 [All research pivots](https://github.com/agastyasandhuja/gnn-earnings-propagation/blob/research/overview/docs/pivots.md).
