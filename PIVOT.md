@@ -1,11 +1,17 @@
-# Staples volatility forecasting
+# Costed WRDS options
 
-Add own volatility history to implied volatility. The development sample showed a 1.30% forecast-loss improvement.
+Translate forecast gains into bid/ask and fee-aware trades. Completed primary trades lost money and open quote gaps remained.
 
-[Research report](docs/wrds-staples-volatility-results.md).
+[Research report](docs/wrds-staples-options-results.md).
 
 ## Code to read
 
-- [wrds_volatility_forecast.py](src/wrds_volatility_forecast.py)
+- [wrds_options_account.py](src/wrds_options_account.py)
+- [wrds_zero_bid_diagnostic.py](src/wrds_zero_bid_diagnostic.py)
+
+## Tests introduced here
+
+- [test_wrds_options_account.py](tests/test_wrds_options_account.py)
+- [test_wrds_zero_bid_diagnostic.py](tests/test_wrds_zero_bid_diagnostic.py)
 
 [All research pivots](https://github.com/agastyasandhuja/gnn-earnings-propagation/blob/research/overview/docs/pivots.md).
