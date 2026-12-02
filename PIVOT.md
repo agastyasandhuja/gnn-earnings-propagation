@@ -1,15 +1,16 @@
-# Volatility-based position sizing
+# ETF momentum and trend
 
-Use a volatility forecast to scale exposure. The fitted blend trailed both single-input allocation rules.
+Test two fixed ETF alternatives with matched benchmarks and trading costs. The preset criteria were inconclusive or failed.
 
-[Research report](docs/volatility-allocation-results.md).
+[Research report](docs/etf-momentum-results.md).
 
 ## Code to read
 
-- [volatility_allocation.py](src/volatility_allocation.py)
+- [run_etf_research.py](src/run_etf_research.py)
+- [rotation_engine.py](src/rotation_engine.py)
 
 ## Tests introduced here
 
-- [test_volatility_allocation.py](tests/test_volatility_allocation.py)
+- [test_rotation_engine.py](tests/test_rotation_engine.py)
 
 [All research pivots](https://github.com/agastyasandhuja/gnn-earnings-propagation/blob/research/overview/docs/pivots.md).
