@@ -10,6 +10,17 @@ Open a branch below to find its supporting documents. Reports may reference lice
 - [Volatility and alternative trading signals](#volatility-and-alternative-trading-signals)
 - [Operating nowcasts and prospective forecasts](#operating-nowcasts-and-prospective-forecasts)
 - [Project-wide verification](#project-wide-verification)
+- [Strategy guides](#strategy-guides)
+
+## Strategy guides
+
+- [Earnings spillovers](strategies/earnings-spillovers.md)
+- [Earnings consensus and drift](strategies/earnings-consensus.md)
+- [Customer signals for supplier returns](strategies/customer-return-signals.md)
+- [Network earnings forecasts](strategies/network-earnings.md)
+- [Volatility, options and sizing](strategies/volatility-options.md)
+- [Systematic portfolio alternatives](strategies/systematic-trading.md)
+- [Fundamental nowcasts and paper forecasts](strategies/fundamental-forecasts.md)
 
 ## Semiconductor pilot and sector expansion
 

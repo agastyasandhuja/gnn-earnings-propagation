@@ -13,15 +13,87 @@ A company’s earnings release can reveal demand, costs, or capacity changes tha
 3. **Test what the graph adds.** Compare an announcement-only ridge model, a directed-edge ridge model, and a one-hop GNN with separate incoming and outgoing messages. The matched MLP removes graph messages. Use expanding time splits, purge overlapping training outcomes at the test cutoff, and use calendar-block resampling for uncertainty. Later studies add own-history and industry controls. [Original design and data requirements](docs/semiconductor-reproduction.md).
 4. **Test net performance separately.** Simulate accounts with stated execution lags, costs, and position rules. Use matched portfolios, the market, or cash as benchmarks according to the protocol. Account for corporate actions and missing quotes before reporting full-period returns. [Stock-account example](docs/earnings-trading-results.md) · [Options-account example](docs/wrds-staples-options-results.md).
 
-## Main pivots
+## Research strategies
 
-| Pivot | Result |
-| --- | --- |
-| Semiconductors → four ecosystems → Walmart suppliers | The original semiconductor result did not hold up in the team’s expansion. Adding links worsened forecast error in all four exploratory ecosystems. Walmart signals showed little incremental value for supplier EPS or revenue. [Sector results](docs/ecosystem-results.md) · [Supplier EPS](docs/supplier-forecast-results.md) · [Supplier revenue](docs/supplier-revenue-forecast-results.md) |
-| Price reaction → EPS surprise and consensus calibration | Company-level calibration improved error in a small staples sample and failed in a broader panel. A post-hoc shared correction lowered normalized error by 3.93% across 591 reports, with unresolved timing and EPS-basis checks. At 10 bps per side, the pre-earnings strategy earned 0.014% of starting capital versus 2.319% for the same-event long-stock/short-SPY benchmark. [Calibration](docs/common-calibration-diagnostic-results.md) · [Trading](docs/earnings-trading-results.md) |
-| Public links → full Revere graph, reported earnings, and nonlinear models | The graph reached 1.59 million historical supplier–customer pairs. Customer momentum and reported-earnings accounts established no edge. Both the linear and nonlinear next-report earnings models failed their preset incremental-value screens. [Graph](docs/wrds-full-company-graph-results.md) · [Accounts](docs/sec-reported-earnings-graph-results.md) · [Forecast models](docs/network-forecasting-status.md) |
-| Return direction → volatility and alternative signals | The staples volatility model lowered forecast loss by 1.30% versus implied volatility alone. Completed primary option trades lost $28,634 after fees, with unresolved quotes preventing a complete account return. Volatility allocation, ETF momentum, analyst revisions, inventory change, and index put-writing produced no verified edge. [Volatility](docs/wrds-staples-volatility-results.md) · [Options](docs/wrds-staples-options-results.md) · [Alternative screens](docs/research-log.md#volatility-and-alternative-trading-signals) |
-| Network inputs → company operating data and forward paper forecasts | Costco’s adjusted EPS nowcast trailed analyst consensus in the retrospective comparison. The paper program began freezing forecasts and their benchmarks before earnings. [Costco nowcast](docs/costco-adjusted-operating-nowcast-results.md) · [Paper forecasts](docs/research-log.md#operating-nowcasts-and-prospective-forecasts) |
+### Earnings spillovers
+
+Test whether an earnings announcement moves economically linked stocks beyond the response of other firms. The chip-sector pilot moved from fundamental surprise to observed returns after hitting consensus-data limits. The sector expansion and Walmart event study did not establish a reliable spillover signal.
+
+1. Build the semiconductor event study.
+2. Expand to four ecosystems.
+3. Narrow to Walmart and disclosed suppliers.
+
+[Strategy branch](https://github.com/agastyasandhuja/gnn-earnings-propagation/tree/earnings-spillovers) · [Detailed guide](docs/strategies/earnings-spillovers.md).
+
+### Earnings consensus and drift
+
+Use pre-release analyst consensus to measure EPS surprise, then test whether historical error can improve forecasts or generate net returns. Company calibration’s small staples gain failed on a broader sample. A pooled correction remains provisional, and the trading tests did not establish an edge.
+
+1. Measure Walmart’s EPS surprise.
+2. Add supplier history, revisions and Walmart operating data.
+3. Calibrate company-specific consensus in staples.
+4. Test earnings anticipation and drift after costs.
+5. Expand the trading universe.
+6. Audit estimate timing and accounting basis.
+7. Retest company calibration on the broad archive.
+8. Test the archive’s recent estimate column.
+9. Check a shared correction and the release clocks.
+
+[Strategy branch](https://github.com/agastyasandhuja/gnn-earnings-propagation/tree/earnings-consensus) · [Detailed guide](docs/strategies/earnings-consensus.md).
+
+### Customer signals for supplier returns
+
+Scale up from public links to historical Revere relationships, then trade on customer price momentum, reported earnings growth and filing-anchored price reactions. The larger graph enabled stronger stock-account tests. Their usable comparisons did not establish positive incremental returns.
+
+1. Build the historical relationship graph.
+2. Form a customer-momentum portfolio.
+3. Move execution to the first session close.
+4. Replace momentum with reported customer EPS growth.
+5. Measure risk-adjusted performance.
+6. Anchor price reactions to filings and reconstruct proceeds.
+
+[Strategy branch](https://github.com/agastyasandhuja/gnn-earnings-propagation/tree/customer-return-signals) · [Detailed guide](docs/strategies/customer-return-signals.md).
+
+### Network earnings forecasts
+
+Use the same dated supplier network to forecast the next fundamental report instead of forming a stock portfolio. The customer signal added little to a linear model, and the nonlinear GNN underperformed the augmented linear comparison.
+
+1. Fit a linear next-report growth model.
+2. Fit a fixed nonlinear graph model.
+
+[Strategy branch](https://github.com/agastyasandhuja/gnn-earnings-propagation/tree/network-earnings) · [Detailed guide](docs/strategies/network-earnings.md).
+
+### Volatility, options and sizing
+
+Forecast how much a stock will move, then test the value of the forecast through spread-aware option execution and position sizing. The staples forecast improved on implied volatility. Option costs, missing marks and simpler allocation baselines kept that gain from establishing a trading edge.
+
+1. Forecast staples volatility.
+2. Translate the forecast into options trades.
+3. Check a public pilot and extended SPY history.
+4. Use the forecast to size market exposure.
+
+[Strategy branch](https://github.com/agastyasandhuja/gnn-earnings-propagation/tree/volatility-options) · [Detailed guide](docs/strategies/volatility-options.md).
+
+### Systematic portfolio alternatives
+
+Test independent, fixed alternatives to the event and network signals. ETF rules, published analyst revision and inventory factors, and index put-writing each face a preselected benchmark. None cleared its comparison and uncertainty requirements.
+
+1. Test ETF momentum and trend.
+2. Check the published analyst-revision factor.
+3. Check the published inventory-change factor.
+4. Screen cash-secured index put-writing.
+
+[Strategy branch](https://github.com/agastyasandhuja/gnn-earnings-propagation/tree/systematic-trading) · [Detailed guide](docs/strategies/systematic-trading.md).
+
+### Fundamental nowcasts and paper forecasts
+
+Model supplier revenue and issuer EPS from operating disclosures, then freeze forecasts and benchmarks ahead of releases. Walmart operating inputs worsened the revenue forecast, Costco’s adjusted nowcast trailed consensus, and the archived paper record contains one favorable scored case.
+
+1. Forecast supplier revenue after Walmart reports.
+2. Nowcast Costco EPS from operating data.
+3. Freeze and score prospective paper forecasts.
+
+[Strategy branch](https://github.com/agastyasandhuja/gnn-earnings-propagation/tree/fundamental-forecasts) · [Detailed guide](docs/strategies/fundamental-forecasts.md).
 
 ## Current paper forecasting strategy
 
