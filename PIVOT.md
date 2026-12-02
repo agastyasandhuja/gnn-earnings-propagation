@@ -1,16 +1,16 @@
-# Shared EPS calibration and clock checks
+# Full historical Revere graph
 
-Test a pooled correction after inspecting the broad panel. The 3.93% relative improvement remains provisional.
+Expand the graph to 1.59 million distinct historical supplier–customer pairs and audit its construction.
 
-[Research report](docs/common-calibration-diagnostic-results.md).
+[Research report](docs/wrds-full-company-graph-results.md).
 
 ## Code to read
 
-- [common_calibration_diagnostic.py](src/common_calibration_diagnostic.py)
-- [archive_eps_source_agreement.py](src/archive_eps_source_agreement.py)
+- [build_wrds_company_graph.py](src/build_wrds_company_graph.py)
+- [audit_wrds_company_graph.py](src/audit_wrds_company_graph.py)
 
 ## Tests introduced here
 
-- [test_archive_eps_source_agreement.py](tests/test_archive_eps_source_agreement.py)
+- [test_wrds_company_graph.py](tests/test_wrds_company_graph.py)
 
 [All research pivots](https://github.com/agastyasandhuja/gnn-earnings-propagation/blob/research/overview/docs/pivots.md).
