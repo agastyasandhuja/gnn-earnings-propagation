@@ -1,18 +1,16 @@
-# Customer price momentum
+# First-close customer momentum
 
-Form industry-adjusted customer signals on the full graph. Corporate actions block a complete recent account, and the hypothetical merger sensitivity trails the market.
+Move entry to the first session close after the signal month. Validation still trails the market and the recent primary account remains incomplete.
 
-[Research report](docs/wrds-customer-momentum-status.md).
+[Research report](docs/wrds-customer-first-close-status.md).
 
 ## Code to read
 
-- [wrds_customer_momentum_prepare_v2.py](src/wrds_customer_momentum_prepare_v2.py)
-- [wrds_customer_momentum_accounts_recovered.py](src/wrds_customer_momentum_accounts_recovered.py)
+- [wrds_customer_first_close_accounts.py](src/wrds_customer_first_close_accounts.py)
+- [wrds_customer_first_close_daily_v2.py](src/wrds_customer_first_close_daily_v2.py)
 
 ## Tests introduced here
 
-- [test_wrds_customer_accounts.py](tests/test_wrds_customer_accounts.py)
-- [test_wrds_customer_ciz_flags.py](tests/test_wrds_customer_ciz_flags.py)
-- [test_wrds_customer_endpoint_recovery.py](tests/test_wrds_customer_endpoint_recovery.py)
+- [test_wrds_customer_first_close.py](tests/test_wrds_customer_first_close.py)
 
 [All research pivots](https://github.com/agastyasandhuja/gnn-earnings-propagation/blob/research/overview/docs/pivots.md).
