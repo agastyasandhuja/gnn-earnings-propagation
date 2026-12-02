@@ -1,15 +1,11 @@
-# Broader company EPS calibration
+# Recent estimate column
 
-Test whether company-specific adjustments generalize. The 591-report company correction failed.
+Test the archive’s recent estimate field separately. It underperformed ordinary consensus.
 
-[Research report](docs/broad-archive-calibration-results.md).
+[Research report](docs/recent-estimate-screen-results.md).
 
 ## Code to read
 
-- [broad_archive_calibration.py](src/broad_archive_calibration.py)
-
-## Tests introduced here
-
-- [test_broad_archive_calibration.py](tests/test_broad_archive_calibration.py)
+- [recent_estimate_screen.py](src/recent_estimate_screen.py)
 
 [All research pivots](https://github.com/agastyasandhuja/gnn-earnings-propagation/blob/research/overview/docs/pivots.md).
