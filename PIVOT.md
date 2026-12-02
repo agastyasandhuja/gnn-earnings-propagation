@@ -1,17 +1,16 @@
-# Supplier EPS with operating information
+# Company-specific staples EPS calibration
 
-Use supplier history and revisions before testing incremental Walmart operating information in the locked evaluation.
+Freeze a trailing-median adjustment on a 12-company cohort. The small retrospective result is source-qualified.
 
-[Research report](docs/supplier-forecast-results.md).
+[Research report](docs/deeper-strategy-results.md).
 
 ## Code to read
 
-- [supplier_forecast_model.py](src/supplier_forecast_model.py)
-- [run_supplier_holdout.py](src/run_supplier_holdout.py)
+- [fresh_consensus_bias.py](src/fresh_consensus_bias.py)
+- [staples_consensus_audit.py](src/staples_consensus_audit.py)
 
 ## Tests introduced here
 
-- [test_supplier_forecast_model.py](tests/test_supplier_forecast_model.py)
-- [test_supplier_holdout.py](tests/test_supplier_holdout.py)
+- [test_fresh_consensus_bias.py](tests/test_fresh_consensus_bias.py)
 
 [All research pivots](https://github.com/agastyasandhuja/gnn-earnings-propagation/blob/research/overview/docs/pivots.md).
