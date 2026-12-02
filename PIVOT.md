@@ -1,15 +1,16 @@
-# Linear next-report earnings network
+# Nonlinear next-report GNN
 
-Forecast a connected firm’s next reported growth. The customer term fell short of the 1% incremental improvement gate.
+Train the fixed one-hop GNN and its no-graph comparison. The GNN’s recent error exceeded the linear model’s.
 
-[Research report](docs/network-next-report-growth-results.md).
+[Research report](docs/network-nonlinear-growth-results.md).
 
 ## Code to read
 
-- [network_next_report_forecast.py](src/network_next_report_forecast.py)
+- [train_network_nonlinear.py](src/train_network_nonlinear.py)
+- [audit_network_nonlinear.py](src/audit_network_nonlinear.py)
 
 ## Tests introduced here
 
-- [test_network_next_report_forecast.py](tests/test_network_next_report_forecast.py)
+- [test_network_nonlinear.py](tests/test_network_nonlinear.py)
 
 [All research pivots](https://github.com/agastyasandhuja/gnn-earnings-propagation/blob/research/overview/docs/pivots.md).
