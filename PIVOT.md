@@ -1,16 +1,16 @@
-# Company-specific staples EPS calibration
+# Anticipation and post-earnings drift
 
-Freeze a trailing-median adjustment on a 12-company cohort. The small retrospective result is source-qualified.
+Translate forecast error into a costed price strategy. The fixed pre-earnings and drift tests failed their success criteria.
 
-[Research report](docs/deeper-strategy-results.md).
+[Research report](docs/earnings-trading-results.md).
 
 ## Code to read
 
-- [fresh_consensus_bias.py](src/fresh_consensus_bias.py)
-- [staples_consensus_audit.py](src/staples_consensus_audit.py)
+- [earnings_backtest_core.py](src/earnings_backtest_core.py)
+- [evaluate_earnings_backtest.py](src/evaluate_earnings_backtest.py)
 
 ## Tests introduced here
 
-- [test_fresh_consensus_bias.py](tests/test_fresh_consensus_bias.py)
+- [test_earnings_backtest_core.py](tests/test_earnings_backtest_core.py)
 
 [All research pivots](https://github.com/agastyasandhuja/gnn-earnings-propagation/blob/research/overview/docs/pivots.md).
