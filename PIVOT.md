@@ -1,18 +1,18 @@
-# Walmart-to-supplier revenue
+# Costco operating-data nowcast
 
-Replace adjusted EPS with a more direct operating target. Customer inputs worsened the supplier revenue forecast.
+Forecast EPS from Costco’s releases and reconcile the quarter and accounting basis. Adjusted EPS accuracy trailed analysts.
 
-[Research report](docs/supplier-revenue-forecast-results.md).
+[Research report](docs/costco-adjusted-operating-nowcast-results.md).
 
 ## Code to read
 
-- [supplier_revenue_forecast.py](src/supplier_revenue_forecast.py)
-- [bridge_supplier_quarterly_revenue_v2.py](src/bridge_supplier_quarterly_revenue_v2.py)
+- [costco_structural_nowcast.py](src/costco_structural_nowcast.py)
+- [costco_adjusted_operating_nowcast.py](src/costco_adjusted_operating_nowcast.py)
 
 ## Tests introduced here
 
-- [test_supplier_revenue_forecast.py](tests/test_supplier_revenue_forecast.py)
-- [test_supplier_revenue_release_bridge.py](tests/test_supplier_revenue_release_bridge.py)
-- [test_supplier_revenue_sources.py](tests/test_supplier_revenue_sources.py)
+- [test_costco_adjusted_nowcast.py](tests/test_costco_adjusted_nowcast.py)
+- [test_costco_operating_panel.py](tests/test_costco_operating_panel.py)
+- [test_costco_structural_nowcast.py](tests/test_costco_structural_nowcast.py)
 
 [All research pivots](https://github.com/agastyasandhuja/gnn-earnings-propagation/blob/research/overview/docs/pivots.md).

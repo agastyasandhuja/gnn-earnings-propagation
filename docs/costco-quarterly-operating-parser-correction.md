@@ -1,0 +1,7 @@
+# Source-format correction before any predictive use
+
+The first23-file extraction retained18 complete sources and five explicit unresolved states. Four older statements contain a separate Preopening expenses row between selling/general/administrative expense and operating income. Another source omits the Press Release separator before the next corporate balance-sheet heading. The first version and all five exceptions remain preserved; no regression, model choice or predictive score was computed from either state.
+
+The second extractor adds a preopening-expense row only where the original statement explicitly presents it, subtracts that separate row in the operating-income identity, and preserves its source tokens and units. A later statement without a separate row is labeled not separately presented; it is not a claim that economic preopening costs were zero. This presentation difference also means an original quarterly expense classification need not equal a later comparative presentation. No economic restatement or EPS adjustment is inferred from classification alone.
+
+The second extractor terminates the financial block at the first next corporate-statement heading or Press Release separator. It retains all23 original files, all rows, first-pass outcomes and unchanged source hashes, and separately freezes its corrected code before rebuilding into v2. Existing forecasts and the old source population are unchanged. These are source-schema corrections and cannot supply performance or complete the profitable-edge objective.
