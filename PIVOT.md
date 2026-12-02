@@ -1,18 +1,16 @@
-# Costco operating-data nowcast
+# Prospective paper EPS forecasts
 
-Forecast EPS from Costco’s releases and reconcile the quarter and accounting basis. Adjusted EPS accuracy trailed analysts.
+Freeze forecasts and benchmarks before release and score issuer-verified actuals. Smucker is the first scored case in the archived record.
 
-[Research report](docs/costco-adjusted-operating-nowcast-results.md).
+[Research report](docs/first-prospective-eps-result.md).
 
 ## Code to read
 
-- [costco_structural_nowcast.py](src/costco_structural_nowcast.py)
-- [costco_adjusted_operating_nowcast.py](src/costco_adjusted_operating_nowcast.py)
+- [paper_eps_forecasts.py](src/paper_eps_forecasts.py)
+- [issue_costco_live_provider_forecast_20261127.py](src/issue_costco_live_provider_forecast_20261127.py)
 
 ## Tests introduced here
 
-- [test_costco_adjusted_nowcast.py](tests/test_costco_adjusted_nowcast.py)
-- [test_costco_operating_panel.py](tests/test_costco_operating_panel.py)
-- [test_costco_structural_nowcast.py](tests/test_costco_structural_nowcast.py)
+- [test_paper_eps_forecasts.py](tests/test_paper_eps_forecasts.py)
 
 [All research pivots](https://github.com/agastyasandhuja/gnn-earnings-propagation/blob/research/overview/docs/pivots.md).
