@@ -1,0 +1,9 @@
+# WRDS-licensed data and everything derived from it stay local
+data/
+data_*/
+legacy/
+*.csv
+raw/
+*.parquet
+*.pkl
+__pycache__/

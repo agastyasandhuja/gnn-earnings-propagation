@@ -1,0 +1,11 @@
+# WRDS-licensed data and everything derived from it stay local
+data_nm/
+data_nm_live/
+reports/live/
+*.csv
+*.npz
+*.pptx
+raw/
+*.parquet
+*.pkl
+__pycache__/

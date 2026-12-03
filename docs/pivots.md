@@ -82,4 +82,18 @@ Each branch groups a connected run of experiments. Its README gives the abstract
 | Nowcast Costco EPS from operating data | [Commit](https://github.com/agastyasandhuja/gnn-earnings-propagation/commit/c03b96c7e8fb216e2a8f0a54a28fbe136353d1c5) | [Report](costco-adjusted-operating-nowcast-results.md) |
 | Freeze and score prospective paper forecasts | [Commit](https://github.com/agastyasandhuja/gnn-earnings-propagation/commit/de1b9378577f0541adbb7fd6fa37d63cdaab1695) | [Report](first-prospective-eps-result.md) |
 
+## Network momentum and relational GNN
+
+[Branch](https://github.com/agastyasandhuja/gnn-earnings-propagation/tree/network-momentum) · [Guide](strategies/network-momentum.md).
+
+| Step | Experiment commit | Report |
+| --- | --- | --- |
+| Rerun the earnings spillover test on WRDS data | [Commit](https://github.com/agastyasandhuja/gnn-earnings-propagation/commit/d2244f648d6a90b14d206dcb193a311dbeca4a0d) | [Report](../earnings_wrds/docs/earnings_propagation_results.pdf) |
+| Build the monthly panel and three graphs | [Commit](https://github.com/agastyasandhuja/gnn-earnings-propagation/commit/f1235270947f053bfb2424d8e7f196fbab540683) | [Report](../network_momentum/README.md) |
+| Test network momentum | [Commit](https://github.com/agastyasandhuja/gnn-earnings-propagation/commit/3c02e0bb0221e8a80294e2cb6f20ae8d6e1b9cbc) | [Report](../network_momentum/docs/network_momentum_preregistration.md) |
+| Rank stocks with a relational GNN | [Commit](https://github.com/agastyasandhuja/gnn-earnings-propagation/commit/ab1a837329000241852533cb6d1ab02d7f88f674) | [Report](../network_momentum/docs/gnn_v2_preregistration.md) |
+| Test portfolios after costs | [Commit](https://github.com/agastyasandhuja/gnn-earnings-propagation/commit/ddd403cb7c83459f7d6468e4ef09958937f4d62c) | [Report](../network_momentum/README.md) |
+| Run the pre-registered round 2 | [Commit](https://github.com/agastyasandhuja/gnn-earnings-propagation/commit/c431b73ae38c165d5478218105035adeb6c32ac8) | [Report](../network_momentum/docs/alpha_round2_preregistration.md) |
+| Run the live paper portfolio | [Commit](https://github.com/agastyasandhuja/gnn-earnings-propagation/commit/37545db729ab2d16ca170679f948b8a3274c5ae5) | [Report](../network_momentum/docs/IMPLEMENTATION.md) |
+
 The historical commits reconstruct the experiment sequence. See the [research timeline](research-log.md) for dates, evidence and source follow-ups.

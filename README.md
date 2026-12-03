@@ -95,6 +95,20 @@ Model supplier revenue and issuer EPS from operating disclosures, then freeze fo
 
 [Strategy branch](https://github.com/agastyasandhuja/gnn-earnings-propagation/tree/fundamental-forecasts) · [Detailed guide](docs/strategies/fundamental-forecasts.md).
 
+### Network momentum and relational GNN
+
+Move from single earnings events to a monthly cross-section of about 2,200 US stocks. Industry and supply-chain partners' past returns predict next-month returns, and supply-chain links add beyond industry and price-similarity graphs (t 2.48, all 200 placebos beaten). A relational GNN beats a linear model on the same features but not the same network without the graph. Only a volatility-managed market-neutral book cleared its pre-registered alpha bar (t 2.00).
+
+1. Rerun the earnings spillover test on WRDS data.
+2. Build the monthly panel and three graphs.
+3. Test network momentum.
+4. Rank stocks with a relational GNN.
+5. Test portfolios after costs.
+6. Run the pre-registered round 2.
+7. Run the live paper portfolio.
+
+[Strategy branch](https://github.com/agastyasandhuja/gnn-earnings-propagation/tree/network-momentum) · [Detailed guide](docs/strategies/network-momentum.md).
+
 ## Current paper forecasting strategy
 
 For the fixed staples cohort, take the median of up to eight prior comparable EPS surprises, each measured as `(actual − consensus) / |consensus|`. Require at least four reports available before the new estimate snapshot. Multiply the median by the absolute value of the fresh consensus EPS, then add it to that consensus. Freeze the forecast and benchmark before release and score against issuer-verified EPS on the same accounting basis. In the first scored case, Smucker’s forecast missed by $0.577 versus $0.700 for archived consensus. Broader validation requires fresh point-in-time estimates and comparable EPS definitions. [Paper forecast procedure](docs/working-forecast-strategy.md) · [First prospective result](docs/first-prospective-eps-result.md) · [Estimates access](docs/wrds-estimates-access-followup.md).
